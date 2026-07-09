@@ -1,0 +1,8 @@
+node_modules/
+target/
+*.class
+.env
+.idea/
+*.log
+build/
+dist/
